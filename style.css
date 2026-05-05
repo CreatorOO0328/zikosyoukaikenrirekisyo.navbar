@@ -1,0 +1,89 @@
+html {
+scroll-behavior: smooth;
+}
+
+body{
+background:rgb(223, 194, 194);
+margin:0px;
+}
+
+.navbar{
+display:flex;
+justify-content: space-between;
+background:rgb(233, 228, 228);
+padding:0px 0px;
+margin:0px;
+}
+
+.navbar a{
+text-decoration: none;
+}
+
+.menu{
+display:flex;
+list-style:none;
+gap:10px;
+color:black;
+margin-right:20px;
+}
+
+.menu a{
+color:black;   
+}
+
+.logo{
+font-size: 28px;
+font-family: "Arial", sans-serif;
+font-weight: 500;
+letter-spacing: 1px;
+color: #333;
+}
+
+h1{
+color:white;
+background:rgb(221, 166, 166);
+border-radius:10px;
+width:200px;
+text-align:center;
+margin:8px;
+margin-bottom:20px;
+padding:10px
+}
+
+h2{
+border-left:10px solid black;
+padding-left:10px;
+margin:8px;
+}
+
+h3{
+margin:8px;
+margin-bottom:30px
+}
+
+table{
+width: 600px;
+margin:10px
+}
+
+.reki{
+text-align:center;
+}
+
+.year{
+text-align:center;
+}
+
+.month{
+text-align:center;
+}
+
+.empty td{
+height:25px;
+}
+
+p{
+margin:8px;
+margin-bottom:30px;
+max-width:800px;
+}
